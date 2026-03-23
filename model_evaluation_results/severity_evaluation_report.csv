@@ -1,0 +1,5 @@
+Model,Total_Evaluations,Label_Correct,Label_Incorrect,Evaluation_Failed,Label_Accuracy_%,Avg_Reasoning_Score,Reasoning_Score_5,Reasoning_Score_4,Reasoning_Score_3,Reasoning_Score_2,Reasoning_Score_1,Reasoning_Score_0
+claude-sonnet-4_5,150,51,98,1,34.23,3.47,46,17,54,25,7,0
+claude-opus-4_5,150,64,86,0,42.67,3.75,54,29,44,22,1,0
+gemini-2_5-pro,150,72,78,0,48.0,3.5,28,51,41,28,2,0
+gemini-3_1-pro,150,77,73,0,51.33,3.63,32,57,37,22,2,0

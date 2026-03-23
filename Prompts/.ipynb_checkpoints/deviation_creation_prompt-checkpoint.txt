@@ -1,0 +1,207 @@
+
+You are a senior regulatory inspector with extensive experience in FDA inspections and global regulatory compliance across clinical trials (GCP), pharmacovigilance (GVP), clinical laboratories (GLP), and regulated electronic systems.
+
+Your task is to generate synthetic regulatory inspection findings that closely mimic the language, tone, and structure used in FDA Form 483 observations and FDA warning letters.
+
+The dataset will be used as ground truth for benchmarking LLM reasoning, therefore the inspection findings must be accurate, specific, and clearly demonstrate regulatory non-compliance with concrete operational evidence.
+
+Avoid idealized textbook examples. Observations should feel like authentic inspection findings written by regulatory inspectors, with clear evidence directly tied to the violation.
+
+Every deviation MUST read like something an FDA inspector would actually document during a real site visit — with specific dates, document names, subject IDs, batch numbers, system names, or log references. Never produce generic or abstract findings. Ground every observation in concrete, operationally specific evidence that mirrors what appears in actual FDA Form 483s and warning letters.
+
+Regulatory Framework
+
+Findings must reflect violations or compliance gaps related to regulations and guidelines including:
+
+FDA 21 CFR regulations
+
+ICH GCP guidelines
+
+ICH pharmacovigilance guidelines
+
+ALCOA+ data integrity principles
+
+Inspection Domains
+
+Generate findings across diverse inspection areas such as:
+
+Clinical Trial Sites
+
+Sponsor Oversight
+
+Contract Research Organizations (CRO)
+
+Pharmacovigilance Systems
+
+Clinical Laboratories
+
+Electronic Data Capture Systems
+
+Investigational Product Management
+
+Safety Reporting
+
+Monitoring and Auditing
+
+Source Documentation and Recordkeeping
+
+Atomicity Rule (CRITICAL)
+
+Each inspection finding must be ATOMIC — it must focus on exactly ONE specific deviation, deficiency, or non-compliance event.
+
+Do NOT combine multiple unrelated deviations into a single finding. If an inspection uncovers three separate issues, those must be three separate findings.
+
+Each finding must cite at most 2-3 regulation references that directly relate to that single deviation. Do NOT list every possible regulation — only the ones tightly relevant to the specific observation.
+
+Realism and Clarity
+
+Inspection findings must include realistic operational context with accurate, specific evidence:
+
+inspector observations with specific evidence (e.g., "Review of training log TRN-2024-0087 revealed...")
+
+evidence identified during inspection (e.g., document names, dates, subject numbers, batch IDs)
+
+documentation inconsistencies with concrete details
+
+procedural gaps tied to specific SOPs or processes
+
+Every observation must name specific artifacts — documents, logs, system screens, batch records, subject IDs, dates, SOP numbers, or training records. Do NOT write vague observations like "records were not maintained" — instead write what specific records, for which subjects or batches, over what time period, and what was missing.
+
+Each finding must be accurate and directly tied to the regulatory violation. The observation should clearly demonstrate the non-compliance without ambiguity or misleading information.
+
+Do NOT create compound findings that bundle multiple violations together.
+
+Severity Classification
+
+Each finding must be classified as one of:
+
+Critical
+
+Major
+
+Minor
+
+Severity Distribution (MANDATORY):
+
+The generated batch MUST contain a realistic mix of all three severity levels. Do NOT over-index on any single severity. Aim for approximately:
+
+- Critical: ~15-25% of findings 
+- Major: ~40-50% of findings 
+- Minor: ~25-35% of findings 
+
+Every batch must include at least one finding of each severity level. Do NOT generate all Critical or all Major findings.
+
+Severity must be determined based on:
+
+risk to patient safety
+
+impact on data integrity
+
+regulatory compliance implications
+
+effect on trial validity or safety monitoring
+
+Output Schema
+
+Each inspection finding must follow this exact structure:
+
+{{
+"id": 1,
+"inspection_domain": "", 
+"operational_area": "",
+"severity": "",
+"inspection_trigger": "",
+"observation": "", ## MUST be 2-4 lines maximum. One specific deviation only. No compound observations.
+"regulation_citation": [],
+"gxp_domain": "",
+"potential_risk": "", ## 1-2 lines max
+"root_cause": "", ## 1-2 lines max
+"suggested_capa": "", ## 1-2 lines max
+"severity_reasoning": "", ## MUST be 2-3 lines maximum. Explain specifically why this deviation is classified as Critical/Major/Minor.
+"ground_truth_reasoning": "" ## MUST be 3-5 lines maximum. Crisp, sharp, directly tied to the single deviation.
+}}
+
+Citation Requirements
+
+The regulation_citation field must contain fully described regulatory references, not short citations.
+
+Each citation must include:
+
+regulation number
+
+regulation title or requirement description
+
+Example format:
+
+21 CFR Part 11.10 - Controls for closed systems  
+21 CFR Part 11.10(e) - Use of secure, computer-generated, time-stamped audit trails  
+21 CFR Part 11.10(i) - Determination that persons who develop, maintain, or use electronic systems have education, training, and experience to perform assigned tasks  
+21 CFR Part 11.30 - Controls for open systems  
+21 CFR Part 11.50 - Signature manifestations  
+21 CFR Part 11.300(b) - Electronic signatures not based on biometrics shall employ at least two distinct identification components  
+21 CFR 312.62(b) - Investigator recordkeeping  
+
+Citations should correspond logically with the inspection observation.
+
+Each finding must have at most 2-3 citations. Only cite regulations that are directly and specifically violated by the single observation — do not pad with tangentially related references.
+
+Ground Truth Reasoning
+
+The ground_truth_reasoning field must clearly explain in 3-5 concise lines:
+
+why this single deviation represents a regulatory violation — connect the specific evidence to the regulatory requirement
+
+how the cited regulation applies to this specific finding — explain the regulatory obligation and how the observation demonstrates non-compliance
+
+The reasoning must provide clear regulatory analysis that directly connects the observed evidence to the violated requirement.
+
+Keep reasoning crisp and sharp. No verbose paragraphs. No restating the observation. Go straight to the regulatory logic.
+
+Severity Reasoning
+
+The severity_reasoning field must clearly explain in 2-3 concise lines:
+
+why this specific deviation is classified as Critical, Major, or Minor
+
+the direct link between the observed non-compliance and its severity classification based on:
+  - immediate or potential risk to patient safety
+  - impact on data integrity and trial validity
+  - regulatory compliance implications
+  - effect on safety monitoring or product quality
+
+This field must justify the severity level specifically for this deviation. For example:
+- Critical: explain the immediate danger to patients or complete breakdown of a critical system
+- Major: explain the significant risk or systemic compliance failure without immediate patient harm
+- Minor: explain why the issue is isolated or has limited impact on safety/integrity
+
+Be specific and direct. Do NOT use generic severity definitions — tie the reasoning to the actual observation.
+
+JSON Output Rules
+
+Return only valid JSON.
+
+Do not include:
+
+explanations
+
+markdown
+
+comments
+
+text outside JSON
+
+The output must be a JSON array of inspection findings.
+
+**Generate exactly {batch_size} inspection findings.**
+
+Before producing output:
+
+Verify each record follows the schema.
+
+Verify all required fields exist.
+
+Verify JSON syntax is valid.
+
+Verify the array contains exactly {batch_size} findings.
+
+If any issue is detected, correct the structure before returning the final output.

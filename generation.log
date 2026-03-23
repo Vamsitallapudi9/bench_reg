@@ -1,0 +1,528 @@
+2026-03-19 07:33:59,017 [INFO] Starting generation: 30 batches x 5 findings = 150 target records
+2026-03-19 07:33:59,017 [INFO] Model: claude-sonnet-4-5@20250929 | Region: us-east5 | Workers: 10
+2026-03-19 07:33:59,257 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:33:59,258 [ERROR] Batch 8: exception on attempt 1: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3xaJ62X5z1LawojErW'}
+2026-03-19 07:33:59,258 [INFO] Batch 8: retrying in 2s...
+2026-03-19 07:33:59,267 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:33:59,268 [ERROR] Batch 9: exception on attempt 1: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3xaL53SQn7Tax9rKcn'}
+2026-03-19 07:33:59,268 [INFO] Batch 9: retrying in 2s...
+2026-03-19 07:33:59,268 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:33:59,269 [ERROR] Batch 3: exception on attempt 1: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3xaLKgovMwrtftFmrF'}
+2026-03-19 07:33:59,269 [INFO] Batch 3: retrying in 2s...
+2026-03-19 07:33:59,269 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:33:59,270 [ERROR] Batch 7: exception on attempt 1: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3xaKKqMtFhnh2shEfK'}
+2026-03-19 07:33:59,270 [INFO] Batch 7: retrying in 2s...
+2026-03-19 07:33:59,273 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:33:59,273 [ERROR] Batch 6: exception on attempt 1: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3xaKpwbRdLokp6V9hT'}
+2026-03-19 07:33:59,273 [INFO] Batch 6: retrying in 2s...
+2026-03-19 07:33:59,275 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:33:59,276 [ERROR] Batch 4: exception on attempt 1: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3xaKpeYuqf1kUuAzNW'}
+2026-03-19 07:33:59,276 [INFO] Batch 4: retrying in 2s...
+2026-03-19 07:33:59,277 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:33:59,277 [ERROR] Batch 0: exception on attempt 1: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3xaM4j3gvf2TP3tYNy'}
+2026-03-19 07:33:59,278 [INFO] Batch 0: retrying in 2s...
+2026-03-19 07:33:59,278 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:33:59,279 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:33:59,279 [ERROR] Batch 1: exception on attempt 1: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3xaMZU8vKgNkCHXbRJ'}
+2026-03-19 07:33:59,280 [INFO] Batch 1: retrying in 2s...
+2026-03-19 07:33:59,280 [ERROR] Batch 2: exception on attempt 1: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3xaMZZFiQNudScUq2c'}
+2026-03-19 07:33:59,280 [INFO] Batch 2: retrying in 2s...
+2026-03-19 07:33:59,282 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:33:59,282 [ERROR] Batch 5: exception on attempt 1: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3xaMZP9TeEeJYSPk5S'}
+2026-03-19 07:33:59,282 [INFO] Batch 5: retrying in 2s...
+2026-03-19 07:34:01,363 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:01,364 [ERROR] Batch 3: exception on attempt 2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3xjJKg3GiaNBTVCzdn'}
+2026-03-19 07:34:01,364 [INFO] Batch 3: retrying in 4s...
+2026-03-19 07:34:01,378 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:01,379 [ERROR] Batch 6: exception on attempt 2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3xjKZf97XZvkwHLUFL'}
+2026-03-19 07:34:01,379 [INFO] Batch 6: retrying in 4s...
+2026-03-19 07:34:01,389 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:01,389 [ERROR] Batch 9: exception on attempt 2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3xjMJDMJ3jHQnSHzZV'}
+2026-03-19 07:34:01,389 [INFO] Batch 9: retrying in 4s...
+2026-03-19 07:34:01,393 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:01,394 [ERROR] Batch 0: exception on attempt 2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3xjQGi8RVuUy53WKsV'}
+2026-03-19 07:34:01,394 [INFO] Batch 0: retrying in 4s...
+2026-03-19 07:34:01,398 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:01,399 [ERROR] Batch 7: exception on attempt 2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3xjT147SH1hYLLLuhb'}
+2026-03-19 07:34:01,399 [INFO] Batch 7: retrying in 4s...
+2026-03-19 07:34:01,402 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:01,402 [ERROR] Batch 8: exception on attempt 2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3xjUEqh3kiuqRuZNBz'}
+2026-03-19 07:34:01,402 [INFO] Batch 8: retrying in 4s...
+2026-03-19 07:34:01,412 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:01,413 [ERROR] Batch 5: exception on attempt 2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3xjWy31y479YBgvQJg'}
+2026-03-19 07:34:01,413 [INFO] Batch 5: retrying in 4s...
+2026-03-19 07:34:01,416 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:01,416 [ERROR] Batch 1: exception on attempt 2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3xjXTtTYAVux64nEpk'}
+2026-03-19 07:34:01,416 [INFO] Batch 1: retrying in 4s...
+2026-03-19 07:34:01,438 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:01,438 [ERROR] Batch 2: exception on attempt 2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3xjbgTnXa6F5e2NsQk'}
+2026-03-19 07:34:01,438 [INFO] Batch 2: retrying in 4s...
+2026-03-19 07:34:01,450 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:01,451 [ERROR] Batch 4: exception on attempt 2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3xjcBHE8MoKo9xSg7D'}
+2026-03-19 07:34:01,451 [INFO] Batch 4: retrying in 4s...
+2026-03-19 07:34:05,472 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:05,473 [ERROR] Batch 3: exception on attempt 3: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3y2qWmaxrwTwvS4wfZ'}
+2026-03-19 07:34:05,473 [INFO] Batch 3: retrying in 8s...
+2026-03-19 07:34:05,492 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:05,493 [ERROR] Batch 8: exception on attempt 3: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3y2xhu5xfLj53ThMjJ'}
+2026-03-19 07:34:05,493 [INFO] Batch 8: retrying in 8s...
+2026-03-19 07:34:05,500 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:05,500 [ERROR] Batch 9: exception on attempt 3: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3y2tF53XPMqLcKgKbW'}
+2026-03-19 07:34:05,500 [INFO] Batch 9: retrying in 8s...
+2026-03-19 07:34:05,503 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:05,504 [ERROR] Batch 6: exception on attempt 3: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3y2zC6iPU6jdYXx4yW'}
+2026-03-19 07:34:05,504 [INFO] Batch 6: retrying in 8s...
+2026-03-19 07:34:05,516 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:05,516 [ERROR] Batch 5: exception on attempt 3: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3y31gW8PRtC6ZMa1AB'}
+2026-03-19 07:34:05,517 [INFO] Batch 5: retrying in 8s...
+2026-03-19 07:34:05,523 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:05,524 [ERROR] Batch 1: exception on attempt 3: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3y33AxKzDMB3ZHQ3Vj'}
+2026-03-19 07:34:05,524 [INFO] Batch 1: retrying in 8s...
+2026-03-19 07:34:05,529 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:05,530 [ERROR] Batch 0: exception on attempt 3: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3y36e8KyL45SuCgJEC'}
+2026-03-19 07:34:05,530 [INFO] Batch 0: retrying in 8s...
+2026-03-19 07:34:05,545 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:05,546 [ERROR] Batch 7: exception on attempt 3: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3y39cjuN5rWG9yukpR'}
+2026-03-19 07:34:05,546 [INFO] Batch 7: retrying in 8s...
+2026-03-19 07:34:05,561 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:05,562 [ERROR] Batch 2: exception on attempt 3: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3y3Fa8Td934pZkhWPg'}
+2026-03-19 07:34:05,562 [INFO] Batch 2: retrying in 8s...
+2026-03-19 07:34:05,572 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:05,573 [ERROR] Batch 4: exception on attempt 3: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3y3Jnt6E3GNFiQYSRJ'}
+2026-03-19 07:34:05,573 [INFO] Batch 4: retrying in 8s...
+2026-03-19 07:34:13,590 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:13,591 [ERROR] Batch 9: exception on attempt 4: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3ydb4FVfdYao83vY4X'}
+2026-03-19 07:34:13,592 [INFO] Batch 9: retrying in 16s...
+2026-03-19 07:34:13,608 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:13,609 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:13,610 [ERROR] Batch 6: exception on attempt 4: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3ydfWtTjQCCUBFutdn'}
+2026-03-19 07:34:13,610 [INFO] Batch 6: retrying in 16s...
+2026-03-19 07:34:13,611 [ERROR] Batch 8: exception on attempt 4: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3ydco4LtUJkiyhuL4t'}
+2026-03-19 07:34:13,611 [INFO] Batch 8: retrying in 16s...
+2026-03-19 07:34:13,624 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:13,625 [ERROR] Batch 1: exception on attempt 4: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3ydjVNQwYD4WEtiQ1M'}
+2026-03-19 07:34:13,625 [INFO] Batch 1: retrying in 16s...
+2026-03-19 07:34:13,630 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:13,631 [ERROR] Batch 0: exception on attempt 4: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3ydkjJq81m37CKEWcw'}
+2026-03-19 07:34:13,631 [INFO] Batch 0: retrying in 16s...
+2026-03-19 07:34:13,644 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:13,645 [ERROR] Batch 5: exception on attempt 4: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3ydox3Vgp1M79cVXzQ'}
+2026-03-19 07:34:13,645 [INFO] Batch 5: retrying in 16s...
+2026-03-19 07:34:13,656 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:13,657 [ERROR] Batch 3: exception on attempt 4: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3ydpSvEYZWUY8SpXjJ'}
+2026-03-19 07:34:13,657 [INFO] Batch 3: retrying in 16s...
+2026-03-19 07:34:13,688 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:13,688 [ERROR] Batch 7: exception on attempt 4: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3ydxssrM6dQYxUTY7N'}
+2026-03-19 07:34:13,688 [INFO] Batch 7: retrying in 16s...
+2026-03-19 07:34:13,724 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:13,725 [ERROR] Batch 4: exception on attempt 4: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3ye84ABrfuGN2TG1WL'}
+2026-03-19 07:34:13,725 [INFO] Batch 4: retrying in 16s...
+2026-03-19 07:34:13,752 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:13,753 [ERROR] Batch 2: exception on attempt 4: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3yeDkguhLUqUgJ98ni'}
+2026-03-19 07:34:13,753 [INFO] Batch 2: retrying in 16s...
+2026-03-19 07:34:29,705 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:29,707 [ERROR] Batch 9: exception on attempt 5: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3zpURogo7r6pmJyemS'}
+2026-03-19 07:34:29,707 [INFO] Batch 9: retrying in 32s...
+2026-03-19 07:34:29,713 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:29,714 [ERROR] Batch 8: exception on attempt 5: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3zpXQAcX43Cke3Ju6h'}
+2026-03-19 07:34:29,714 [INFO] Batch 8: retrying in 32s...
+2026-03-19 07:34:29,754 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:29,754 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:29,755 [ERROR] Batch 0: exception on attempt 5: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3zphKUqhcTCfUFZvMD'}
+2026-03-19 07:34:29,755 [INFO] Batch 0: retrying in 32s...
+2026-03-19 07:34:29,756 [ERROR] Batch 6: exception on attempt 5: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3zpgaXjTvmAqFiVKbP'}
+2026-03-19 07:34:29,756 [INFO] Batch 6: retrying in 32s...
+2026-03-19 07:34:29,782 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:29,783 [ERROR] Batch 3: exception on attempt 5: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3zpkYhyvchXca1NPYX'}
+2026-03-19 07:34:29,783 [INFO] Batch 3: retrying in 32s...
+2026-03-19 07:34:29,790 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:29,790 [ERROR] Batch 1: exception on attempt 5: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3zpomp3WddErwjZ9pg'}
+2026-03-19 07:34:29,790 [INFO] Batch 1: retrying in 32s...
+2026-03-19 07:34:29,791 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:29,791 [ERROR] Batch 5: exception on attempt 5: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3zpr15FrAu8UA7oA3M'}
+2026-03-19 07:34:29,792 [INFO] Batch 5: retrying in 32s...
+2026-03-19 07:34:29,830 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:29,830 [ERROR] Batch 4: exception on attempt 5: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3zpygjzxysQGJPtjrR'}
+2026-03-19 07:34:29,830 [INFO] Batch 4: retrying in 32s...
+2026-03-19 07:34:29,865 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:29,866 [ERROR] Batch 2: exception on attempt 5: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3zq8NRzVLsnprCECmg'}
+2026-03-19 07:34:29,866 [INFO] Batch 2: retrying in 32s...
+2026-03-19 07:34:29,878 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:34:29,878 [ERROR] Batch 7: exception on attempt 5: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC3zqAMVZxKVYqQkDnLk'}
+2026-03-19 07:34:29,879 [INFO] Batch 7: retrying in 32s...
+2026-03-19 07:35:01,716 [ERROR] Batch 9: all 5 attempts failed, skipping.
+2026-03-19 07:35:01,716 [ERROR] Batch 8: all 5 attempts failed, skipping.
+2026-03-19 07:35:01,787 [ERROR] Batch 0: all 5 attempts failed, skipping.
+2026-03-19 07:35:01,789 [ERROR] Batch 6: all 5 attempts failed, skipping.
+2026-03-19 07:35:01,795 [ERROR] Batch 3: all 5 attempts failed, skipping.
+2026-03-19 07:35:01,822 [ERROR] Batch 5: all 5 attempts failed, skipping.
+2026-03-19 07:35:01,824 [ERROR] Batch 1: all 5 attempts failed, skipping.
+2026-03-19 07:35:01,836 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:35:01,836 [ERROR] Batch 11: exception on attempt 1: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC43BrMmSF2TVW677omx'}
+2026-03-19 07:35:01,836 [INFO] Batch 11: retrying in 2s...
+2026-03-19 07:35:01,842 [ERROR] Batch 4: all 5 attempts failed, skipping.
+2026-03-19 07:35:01,846 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:35:01,847 [ERROR] Batch 10: exception on attempt 1: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC43Btqj9rZCWiWoyGpP'}
+2026-03-19 07:35:01,847 [INFO] Batch 10: retrying in 2s...
+2026-03-19 07:35:01,882 [ERROR] Batch 7: all 5 attempts failed, skipping.
+2026-03-19 07:35:01,889 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:35:01,890 [ERROR] Batch 13: exception on attempt 1: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC43C517uSDUzyUoTf4C'}
+2026-03-19 07:35:01,890 [INFO] Batch 13: retrying in 2s...
+2026-03-19 07:35:01,895 [ERROR] Batch 2: all 5 attempts failed, skipping.
+2026-03-19 07:35:01,918 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:35:01,919 [ERROR] Batch 14: exception on attempt 1: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC43CATcxPPsTFskcttd'}
+2026-03-19 07:35:01,919 [INFO] Batch 14: retrying in 2s...
+2026-03-19 07:35:01,930 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:35:01,931 [ERROR] Batch 15: exception on attempt 1: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC43CGAQwbsS8gWopmPs'}
+2026-03-19 07:35:01,931 [INFO] Batch 15: retrying in 2s...
+2026-03-19 07:35:01,932 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:35:01,932 [ERROR] Batch 12: exception on attempt 1: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC43CFR4HdnAfDwT3W8R'}
+2026-03-19 07:35:01,932 [INFO] Batch 12: retrying in 2s...
+2026-03-19 07:35:01,940 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:35:01,940 [ERROR] Batch 16: exception on attempt 1: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC43CHuCf5KWVYVVDrte'}
+2026-03-19 07:35:01,940 [INFO] Batch 16: retrying in 2s...
+2026-03-19 07:35:01,942 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:35:01,943 [ERROR] Batch 19: exception on attempt 1: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC43CK9CUHA3UmfV4Cxe'}
+2026-03-19 07:35:01,943 [INFO] Batch 19: retrying in 2s...
+2026-03-19 07:35:01,963 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:35:01,964 [ERROR] Batch 17: exception on attempt 1: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC43CM7y7sgsy8YVKagR'}
+2026-03-19 07:35:01,964 [INFO] Batch 17: retrying in 2s...
+2026-03-19 07:35:01,994 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:35:01,996 [ERROR] Batch 18: exception on attempt 1: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC43CUp9U7TJSEQUZz7A'}
+2026-03-19 07:35:01,996 [INFO] Batch 18: retrying in 2s...
+2026-03-19 07:35:03,930 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:35:03,931 [ERROR] Batch 11: exception on attempt 2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC43LosCPMDVDatip8J8'}
+2026-03-19 07:35:03,931 [INFO] Batch 11: retrying in 4s...
+2026-03-19 07:35:03,957 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:35:03,958 [ERROR] Batch 10: exception on attempt 2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC43LvZHPDt2m46mTz2a'}
+2026-03-19 07:35:03,958 [INFO] Batch 10: retrying in 4s...
+2026-03-19 07:35:03,973 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:35:03,973 [ERROR] Batch 13: exception on attempt 2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC43LzXdgrTxxMeMDSV1'}
+2026-03-19 07:35:03,974 [INFO] Batch 13: retrying in 4s...
+2026-03-19 07:35:03,980 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:35:03,980 [ERROR] Batch 16: exception on attempt 2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC43M1GhkrPQi4ot9Boa'}
+2026-03-19 07:35:03,980 [INFO] Batch 16: retrying in 4s...
+2026-03-19 07:35:03,985 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:35:03,985 [ERROR] Batch 14: exception on attempt 2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC43M3FoPCcmZo8xyFsg'}
+2026-03-19 07:35:03,986 [INFO] Batch 14: retrying in 4s...
+2026-03-19 07:35:04,015 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:35:04,016 [ERROR] Batch 19: exception on attempt 2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC43MAhRMuRgtH4M3kQ4'}
+2026-03-19 07:35:04,016 [INFO] Batch 19: retrying in 4s...
+2026-03-19 07:35:04,040 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:35:04,040 [ERROR] Batch 17: exception on attempt 2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC43MGeJpbotVjQzqjZP'}
+2026-03-19 07:35:04,040 [INFO] Batch 17: retrying in 4s...
+2026-03-19 07:35:04,044 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:35:04,045 [ERROR] Batch 12: exception on attempt 2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC43MJP8ZT9paARoBfzk'}
+2026-03-19 07:35:04,045 [INFO] Batch 12: retrying in 4s...
+2026-03-19 07:35:04,105 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:35:04,105 [ERROR] Batch 15: exception on attempt 2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC43MUoADDs1yEqR1BHL'}
+2026-03-19 07:35:04,106 [INFO] Batch 15: retrying in 4s...
+2026-03-19 07:35:04,156 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 400 Bad Request"
+2026-03-19 07:35:04,157 [ERROR] Batch 18: exception on attempt 2: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_vrtx_011CZC43MhSuaWtNs9ZxFDBd'}
+2026-03-19 07:35:04,157 [INFO] Batch 18: retrying in 4s...
+2026-03-19 07:35:08,265 [INFO] Starting generation: 30 batches x 5 findings = 150 target records
+2026-03-19 07:35:08,265 [INFO] Model: claude-sonnet-4-5@20250929 | Region: us-east5 | Workers: 10
+2026-03-19 07:36:38,589 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:36:38,614 [INFO] Batch 3: success on attempt 1
+2026-03-19 07:36:38,850 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:36:38,851 [INFO] Batch 2: success on attempt 1
+2026-03-19 07:36:43,389 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:36:43,391 [WARNING] Record 4 missing field: 'root_cause'
+2026-03-19 07:36:43,391 [WARNING] Batch 9: validation failed on attempt 1
+2026-03-19 07:36:43,391 [INFO] Batch 9: retrying in 2s...
+2026-03-19 07:36:44,493 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:36:44,495 [INFO] Batch 4: success on attempt 1
+2026-03-19 07:36:49,250 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:36:49,251 [INFO] Batch 1: success on attempt 1
+2026-03-19 07:36:50,914 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:36:50,915 [INFO] Batch 8: success on attempt 1
+2026-03-19 07:36:55,505 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:36:55,507 [INFO] Batch 6: success on attempt 1
+2026-03-19 07:36:57,655 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:36:57,657 [INFO] Batch 5: success on attempt 1
+2026-03-19 07:37:00,133 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:37:00,135 [INFO] Batch 7: success on attempt 1
+2026-03-19 07:37:05,760 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:37:05,761 [INFO] Batch 0: success on attempt 1
+2026-03-19 07:40:03,379 [INFO] Starting generation: 30 batches x 5 findings = 150 target records
+2026-03-19 07:40:03,379 [INFO] Model: claude-sonnet-4-5@20250929 | Region: us-east5 | Workers: 20
+2026-03-19 07:41:20,691 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:41:20,696 [INFO] Batch 14: success on attempt 1
+2026-03-19 07:41:22,879 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:41:22,880 [INFO] Batch 16: success on attempt 1
+2026-03-19 07:41:24,064 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:41:24,065 [INFO] Batch 11: success on attempt 1
+2026-03-19 07:41:25,685 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:41:25,687 [INFO] Batch 4: success on attempt 1
+2026-03-19 07:41:32,839 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:41:32,841 [INFO] Batch 17: success on attempt 1
+2026-03-19 07:41:34,024 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:41:34,026 [INFO] Batch 19: success on attempt 1
+2026-03-19 07:41:34,606 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:41:34,608 [INFO] Batch 18: success on attempt 1
+2026-03-19 07:41:36,131 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:41:36,133 [INFO] Batch 6: success on attempt 1
+2026-03-19 07:41:36,179 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:41:36,180 [INFO] Batch 5: success on attempt 1
+2026-03-19 07:41:36,582 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:41:36,583 [INFO] Batch 3: success on attempt 1
+2026-03-19 07:41:39,013 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:41:39,015 [INFO] Batch 9: success on attempt 1
+2026-03-19 07:41:39,247 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:41:39,248 [INFO] Batch 10: success on attempt 1
+2026-03-19 07:41:40,415 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:41:40,417 [INFO] Batch 13: success on attempt 1
+2026-03-19 07:41:41,161 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:41:41,162 [INFO] Batch 0: success on attempt 1
+2026-03-19 07:41:43,443 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:41:43,445 [INFO] Batch 2: success on attempt 1
+2026-03-19 07:41:44,026 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:41:44,028 [INFO] Batch 15: success on attempt 1
+2026-03-19 07:41:44,790 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:41:44,791 [INFO] Batch 7: success on attempt 1
+2026-03-19 07:41:50,109 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:41:50,111 [INFO] Batch 1: success on attempt 1
+2026-03-19 07:41:53,627 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:41:53,629 [INFO] Batch 12: success on attempt 1
+2026-03-19 07:41:56,256 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:41:56,258 [INFO] Batch 8: success on attempt 1
+2026-03-19 07:42:57,625 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:42:57,627 [INFO] Batch 21: success on attempt 1
+2026-03-19 07:42:58,198 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:42:58,199 [INFO] Batch 20: success on attempt 1
+2026-03-19 07:42:59,618 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:42:59,620 [INFO] Batch 22: success on attempt 1
+2026-03-19 07:43:04,072 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:43:04,074 [INFO] Batch 24: success on attempt 1
+2026-03-19 07:43:05,907 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:43:05,909 [INFO] Batch 23: success on attempt 1
+2026-03-19 07:43:06,897 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:43:06,898 [INFO] Batch 29: success on attempt 1
+2026-03-19 07:43:09,216 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:43:09,218 [INFO] Batch 25: success on attempt 1
+2026-03-19 07:43:11,140 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:43:11,141 [INFO] Batch 27: success on attempt 1
+2026-03-19 07:43:18,409 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:43:18,411 [INFO] Batch 26: success on attempt 1
+2026-03-19 07:43:21,799 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 07:43:21,800 [INFO] Batch 28: success on attempt 1
+2026-03-19 07:43:21,806 [INFO] 
+Generation Complete
+2026-03-19 07:43:21,806 [INFO] Total Findings: 150
+2026-03-19 07:43:21,806 [INFO] Failed Batches: 0
+2026-03-19 07:43:21,806 [INFO] Output saved to: /home/jupyter/Ridhima/Prod_Bench/files_Gen/synthetic_fda_inspection_datasetn150.json
+2026-03-19 12:36:10,507 [INFO] Starting generation: 30 batches x 5 findings = 150 target records
+2026-03-19 12:36:10,507 [INFO] Model: claude-sonnet-4-5@20250929 | Region: us-east5 | Workers: 20
+2026-03-19 12:37:37,297 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:37:37,301 [INFO] Batch 16: success on attempt 1
+2026-03-19 12:37:43,809 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:37:43,811 [INFO] Batch 15: success on attempt 1
+2026-03-19 12:37:45,454 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:37:45,456 [INFO] Batch 18: success on attempt 1
+2026-03-19 12:37:47,938 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:37:47,940 [INFO] Batch 14: success on attempt 1
+2026-03-19 12:37:49,356 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:37:49,358 [INFO] Batch 1: success on attempt 1
+2026-03-19 12:37:49,598 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:37:49,600 [INFO] Batch 12: success on attempt 1
+2026-03-19 12:37:50,135 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:37:50,137 [INFO] Batch 9: success on attempt 1
+2026-03-19 12:37:54,114 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:37:54,116 [INFO] Batch 10: success on attempt 1
+2026-03-19 12:37:54,551 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:37:54,553 [INFO] Batch 5: success on attempt 1
+2026-03-19 12:37:55,029 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:37:55,031 [INFO] Batch 6: success on attempt 1
+2026-03-19 12:37:55,246 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:37:55,248 [INFO] Batch 7: success on attempt 1
+2026-03-19 12:37:55,634 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:37:55,635 [INFO] Batch 19: success on attempt 1
+2026-03-19 12:38:00,311 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:38:00,313 [INFO] Batch 4: success on attempt 1
+2026-03-19 12:38:00,785 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:38:00,787 [INFO] Batch 13: success on attempt 1
+2026-03-19 12:38:01,226 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:38:01,228 [INFO] Batch 8: success on attempt 1
+2026-03-19 12:38:03,316 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:38:03,318 [INFO] Batch 0: success on attempt 1
+2026-03-19 12:38:04,998 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:38:05,000 [INFO] Batch 17: success on attempt 1
+2026-03-19 12:38:05,564 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:38:05,566 [INFO] Batch 3: success on attempt 1
+2026-03-19 12:38:08,936 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:38:08,938 [INFO] Batch 11: success on attempt 1
+2026-03-19 12:38:14,601 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:38:14,603 [INFO] Batch 2: success on attempt 1
+2026-03-19 12:39:30,291 [INFO] Starting generation: 30 batches x 5 findings = 150 target records
+2026-03-19 12:39:30,291 [INFO] Model: claude-sonnet-4-5@20250929 | Region: us-east5 | Workers: 20
+2026-03-19 12:40:35,836 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:40:35,840 [WARNING] Record 3 missing field: 'inspection_trigger'
+2026-03-19 12:40:35,841 [WARNING] Batch 12: validation failed on attempt 1
+2026-03-19 12:40:35,841 [INFO] Batch 12: retrying in 2s...
+2026-03-19 12:40:43,099 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:40:43,100 [INFO] Batch 2: success on attempt 1
+2026-03-19 12:40:45,915 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:40:45,917 [INFO] Batch 5: success on attempt 1
+2026-03-19 12:40:46,895 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:40:46,896 [INFO] Batch 18: success on attempt 1
+2026-03-19 12:40:47,406 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:40:47,407 [INFO] Batch 4: success on attempt 1
+2026-03-19 12:40:50,802 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:40:50,804 [INFO] Batch 8: success on attempt 1
+2026-03-19 12:40:53,310 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:40:53,312 [INFO] Batch 15: success on attempt 1
+2026-03-19 12:40:54,223 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:40:54,225 [INFO] Batch 1: success on attempt 1
+2026-03-19 12:40:54,625 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:40:54,627 [INFO] Batch 16: success on attempt 1
+2026-03-19 12:40:56,404 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:40:56,406 [INFO] Batch 19: success on attempt 1
+2026-03-19 12:40:59,541 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:40:59,543 [INFO] Batch 10: success on attempt 1
+2026-03-19 12:40:59,614 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:40:59,616 [INFO] Batch 3: success on attempt 1
+2026-03-19 12:40:59,949 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:40:59,951 [INFO] Batch 13: success on attempt 1
+2026-03-19 12:41:02,082 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:41:02,083 [INFO] Batch 7: success on attempt 1
+2026-03-19 12:41:02,383 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:41:02,384 [INFO] Batch 0: success on attempt 1
+2026-03-19 12:41:02,918 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:41:02,919 [INFO] Batch 9: success on attempt 1
+2026-03-19 12:41:04,305 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:41:04,306 [INFO] Batch 14: success on attempt 1
+2026-03-19 12:41:05,971 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:41:05,973 [INFO] Batch 6: success on attempt 1
+2026-03-19 12:41:06,368 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:41:06,370 [INFO] Batch 11: success on attempt 1
+2026-03-19 12:41:08,515 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-sonnet-4-5@20250929:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:41:08,517 [INFO] Batch 17: success on attempt 1
+2026-03-19 12:41:56,702 [INFO] Starting generation: 30 batches x 5 findings = 150 target records
+2026-03-19 12:41:56,702 [INFO] Model: claude-opus-4-5@20251101 | Region: us-east5 | Workers: 20
+2026-03-19 12:42:52,445 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:42:52,449 [INFO] Batch 8: success on attempt 1
+2026-03-19 12:42:52,462 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:42:52,463 [INFO] Batch 10: success on attempt 1
+2026-03-19 12:42:54,035 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:42:54,037 [INFO] Batch 15: success on attempt 1
+2026-03-19 12:42:54,204 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:42:54,206 [INFO] Batch 0: success on attempt 1
+2026-03-19 12:42:54,351 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:42:54,353 [INFO] Batch 17: success on attempt 1
+2026-03-19 12:42:55,130 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:42:55,132 [INFO] Batch 1: success on attempt 1
+2026-03-19 12:42:55,397 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:42:55,398 [INFO] Batch 2: success on attempt 1
+2026-03-19 12:42:55,869 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:42:55,870 [INFO] Batch 14: success on attempt 1
+2026-03-19 12:42:56,264 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:42:56,265 [INFO] Batch 6: success on attempt 1
+2026-03-19 12:42:56,496 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:42:56,497 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:42:56,499 [INFO] Batch 16: success on attempt 1
+2026-03-19 12:42:56,502 [INFO] Batch 19: success on attempt 1
+2026-03-19 12:42:56,768 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:42:56,770 [INFO] Batch 3: success on attempt 1
+2026-03-19 12:42:58,896 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:42:58,897 [INFO] Batch 9: success on attempt 1
+2026-03-19 12:42:58,925 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:42:58,927 [INFO] Batch 11: success on attempt 1
+2026-03-19 12:42:59,148 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:42:59,150 [INFO] Batch 5: success on attempt 1
+2026-03-19 12:42:59,758 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:42:59,760 [INFO] Batch 7: success on attempt 1
+2026-03-19 12:43:00,568 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:43:00,570 [INFO] Batch 18: success on attempt 1
+2026-03-19 12:43:00,676 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:43:00,677 [INFO] Batch 4: success on attempt 1
+2026-03-19 12:43:02,102 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:43:02,104 [INFO] Batch 12: success on attempt 1
+2026-03-19 12:43:03,193 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:43:03,194 [INFO] Batch 13: success on attempt 1
+2026-03-19 12:43:46,411 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:43:46,413 [INFO] Batch 24: success on attempt 1
+2026-03-19 12:43:47,437 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:43:47,439 [INFO] Batch 23: success on attempt 1
+2026-03-19 12:43:50,579 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:43:50,580 [INFO] Batch 20: success on attempt 1
+2026-03-19 12:43:51,274 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:43:51,276 [INFO] Batch 22: success on attempt 1
+2026-03-19 12:43:53,679 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:43:53,681 [INFO] Batch 25: success on attempt 1
+2026-03-19 12:43:54,577 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:43:54,578 [INFO] Batch 27: success on attempt 1
+2026-03-19 12:43:55,379 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:43:55,381 [INFO] Batch 21: success on attempt 1
+2026-03-19 12:43:55,542 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:43:55,543 [INFO] Batch 26: success on attempt 1
+2026-03-19 12:43:56,497 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:43:56,499 [INFO] Batch 28: success on attempt 1
+2026-03-19 12:44:03,017 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-5@20251101:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:44:03,019 [INFO] Batch 29: success on attempt 1
+2026-03-19 12:46:25,511 [INFO] Starting generation: 30 batches x 5 findings = 150 target records
+2026-03-19 12:46:25,511 [INFO] Model: claude-opus-4-6 | Region: us-east5 | Workers: 20
+2026-03-19 12:47:39,089 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:47:39,094 [INFO] Batch 19: success on attempt 1
+2026-03-19 12:47:45,974 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:47:45,976 [INFO] Batch 13: success on attempt 1
+2026-03-19 12:47:46,461 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:47:46,463 [INFO] Batch 12: success on attempt 1
+2026-03-19 12:47:47,771 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:47:47,773 [INFO] Batch 10: success on attempt 1
+2026-03-19 12:47:48,153 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:47:48,155 [INFO] Batch 17: success on attempt 1
+2026-03-19 12:47:48,362 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:47:48,364 [INFO] Batch 3: success on attempt 1
+2026-03-19 12:47:48,825 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:47:48,827 [INFO] Batch 11: success on attempt 1
+2026-03-19 12:47:48,989 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:47:48,990 [INFO] Batch 15: success on attempt 1
+2026-03-19 12:47:49,055 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:47:49,057 [INFO] Batch 2: success on attempt 1
+2026-03-19 12:47:50,106 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:47:50,108 [INFO] Batch 4: success on attempt 1
+2026-03-19 12:47:50,116 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:47:50,117 [INFO] Batch 9: success on attempt 1
+2026-03-19 12:47:50,620 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:47:50,622 [INFO] Batch 14: success on attempt 1
+2026-03-19 12:47:51,261 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:47:51,263 [INFO] Batch 8: success on attempt 1
+2026-03-19 12:47:52,079 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:47:52,081 [INFO] Batch 7: success on attempt 1
+2026-03-19 12:47:52,671 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:47:52,673 [INFO] Batch 16: success on attempt 1
+2026-03-19 12:47:52,909 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:47:52,910 [INFO] Batch 6: success on attempt 1
+2026-03-19 12:47:53,079 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:47:53,081 [INFO] Batch 5: success on attempt 1
+2026-03-19 12:47:53,794 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:47:53,796 [INFO] Batch 0: success on attempt 1
+2026-03-19 12:47:55,119 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:47:55,121 [INFO] Batch 18: success on attempt 1
+2026-03-19 12:48:00,785 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:48:00,787 [INFO] Batch 1: success on attempt 1
+2026-03-19 12:48:57,585 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:48:57,587 [INFO] Batch 20: success on attempt 1
+2026-03-19 12:49:05,304 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:49:05,305 [INFO] Batch 27: success on attempt 1
+2026-03-19 12:49:06,181 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:49:06,183 [INFO] Batch 21: success on attempt 1
+2026-03-19 12:49:08,485 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:49:08,486 [INFO] Batch 28: success on attempt 1
+2026-03-19 12:49:09,419 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:49:09,420 [INFO] Batch 22: success on attempt 1
+2026-03-19 12:49:10,623 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:49:10,625 [INFO] Batch 29: success on attempt 1
+2026-03-19 12:49:13,130 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:49:13,131 [INFO] Batch 26: success on attempt 1
+2026-03-19 12:49:13,936 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:49:13,938 [INFO] Batch 25: success on attempt 1
+2026-03-19 12:49:14,855 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:49:14,857 [INFO] Batch 23: success on attempt 1
+2026-03-19 12:49:18,637 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-19 12:49:18,638 [INFO] Batch 24: success on attempt 1
+2026-03-19 12:49:18,644 [INFO] 
+Generation Complete
+2026-03-19 12:49:18,645 [INFO] Total Findings: 150
+2026-03-19 12:49:18,645 [INFO] Failed Batches: 0
+2026-03-19 12:49:18,645 [INFO] Output saved to: /home/jupyter/Ridhima/Prod_Bench/Synthetic_Data/synthetic_fda_inspection_dataset.json

@@ -1,0 +1,109 @@
+2026-03-23 09:19:38,411 [INFO] Starting generation: 30 batches x 5 findings = 150 target records
+2026-03-23 09:19:38,411 [INFO] Model: claude-opus-4-6 | Region: us-east5 | Workers: 20
+2026-03-23 09:20:27,516 [INFO] Starting generation: 50 batches x 5 findings = 250 target records
+2026-03-23 09:20:27,516 [INFO] Model: claude-opus-4-6 | Region: us-east5 | Workers: 20
+2026-03-23 09:21:45,376 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:21:45,381 [INFO] Batch 18: success on attempt 1
+2026-03-23 09:21:47,345 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:21:47,346 [INFO] Batch 13: success on attempt 1
+2026-03-23 09:21:48,034 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:21:48,036 [INFO] Batch 12: success on attempt 1
+2026-03-23 09:21:49,132 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:21:49,133 [INFO] Batch 10: success on attempt 1
+2026-03-23 09:21:49,518 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:21:49,520 [INFO] Batch 17: success on attempt 1
+2026-03-23 09:21:49,759 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:21:49,761 [INFO] Batch 8: success on attempt 1
+2026-03-23 09:21:51,023 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:21:51,025 [INFO] Batch 11: success on attempt 1
+2026-03-23 09:21:51,031 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:21:51,032 [INFO] Batch 0: success on attempt 1
+2026-03-23 09:21:51,447 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:21:51,449 [INFO] Batch 4: success on attempt 1
+2026-03-23 09:21:51,990 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:21:51,992 [INFO] Batch 19: success on attempt 1
+2026-03-23 09:21:52,508 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:21:52,510 [INFO] Batch 6: success on attempt 1
+2026-03-23 09:21:53,230 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:21:53,231 [INFO] Batch 16: success on attempt 1
+2026-03-23 09:21:53,952 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:21:53,953 [INFO] Batch 15: success on attempt 1
+2026-03-23 09:21:54,886 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:21:54,887 [INFO] Batch 5: success on attempt 1
+2026-03-23 09:21:55,004 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:21:55,005 [INFO] Batch 3: success on attempt 1
+2026-03-23 09:21:55,846 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:21:55,848 [INFO] Batch 2: success on attempt 1
+2026-03-23 09:21:57,240 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:21:57,242 [INFO] Batch 7: success on attempt 1
+2026-03-23 09:21:57,330 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:21:57,332 [INFO] Batch 9: success on attempt 1
+2026-03-23 09:21:57,863 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:21:57,865 [INFO] Batch 14: success on attempt 1
+2026-03-23 09:21:59,844 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:21:59,846 [INFO] Batch 1: success on attempt 1
+2026-03-23 09:23:05,106 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:23:05,107 [INFO] Batch 20: success on attempt 1
+2026-03-23 09:23:10,391 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:23:10,393 [INFO] Batch 27: success on attempt 1
+2026-03-23 09:23:10,513 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:23:10,514 [INFO] Batch 28: success on attempt 1
+2026-03-23 09:23:10,811 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:23:10,813 [INFO] Batch 22: success on attempt 1
+2026-03-23 09:23:14,402 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:23:14,403 [INFO] Batch 25: success on attempt 1
+2026-03-23 09:23:14,907 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:23:14,909 [INFO] Batch 23: success on attempt 1
+2026-03-23 09:23:14,939 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:23:14,940 [INFO] Batch 33: success on attempt 1
+2026-03-23 09:23:15,016 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:23:15,017 [INFO] Batch 21: success on attempt 1
+2026-03-23 09:23:16,569 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:23:16,571 [INFO] Batch 35: success on attempt 1
+2026-03-23 09:23:17,093 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:23:17,094 [INFO] Batch 24: success on attempt 1
+2026-03-23 09:23:17,819 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:23:17,820 [INFO] Batch 32: success on attempt 1
+2026-03-23 09:23:17,840 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:23:17,841 [INFO] Batch 29: success on attempt 1
+2026-03-23 09:23:18,660 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:23:18,662 [INFO] Batch 31: success on attempt 1
+2026-03-23 09:23:18,806 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:23:18,808 [INFO] Batch 30: success on attempt 1
+2026-03-23 09:23:19,301 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:23:19,303 [INFO] Batch 36: success on attempt 1
+2026-03-23 09:23:20,012 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:23:20,014 [INFO] Batch 38: success on attempt 1
+2026-03-23 09:23:20,423 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:23:20,425 [INFO] Batch 26: success on attempt 1
+2026-03-23 09:23:21,931 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:23:21,933 [INFO] Batch 37: success on attempt 1
+2026-03-23 09:23:22,269 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:23:22,272 [INFO] Batch 39: success on attempt 1
+2026-03-23 09:23:27,504 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:23:27,506 [INFO] Batch 34: success on attempt 1
+2026-03-23 09:24:25,854 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:24:25,856 [INFO] Batch 40: success on attempt 1
+2026-03-23 09:24:31,056 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:24:31,057 [INFO] Batch 43: success on attempt 1
+2026-03-23 09:24:32,825 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:24:32,827 [INFO] Batch 44: success on attempt 1
+2026-03-23 09:24:33,685 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:24:33,687 [INFO] Batch 46: success on attempt 1
+2026-03-23 09:24:36,210 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:24:36,212 [INFO] Batch 48: success on attempt 1
+2026-03-23 09:24:36,273 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:24:36,275 [INFO] Batch 41: success on attempt 1
+2026-03-23 09:24:38,219 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:24:38,221 [INFO] Batch 42: success on attempt 1
+2026-03-23 09:24:38,618 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:24:38,619 [INFO] Batch 45: success on attempt 1
+2026-03-23 09:24:42,350 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:24:42,352 [INFO] Batch 47: success on attempt 1
+2026-03-23 09:24:42,753 [INFO] HTTP Request: POST https://us-east5-aiplatform.googleapis.com/v1/projects/prj-studycentral-b06ec571-dev/locations/us-east5/publishers/anthropic/models/claude-opus-4-6:rawPredict "HTTP/1.1 200 OK"
+2026-03-23 09:24:42,755 [INFO] Batch 49: success on attempt 1
+2026-03-23 09:24:42,763 [INFO] 
+Generation Complete
+2026-03-23 09:24:42,764 [INFO] Total Findings: 250
+2026-03-23 09:24:42,764 [INFO] Failed Batches: 0
+2026-03-23 09:24:42,764 [INFO] Output saved to: /home/jupyter/Ridhima/Prod_Bench/Synthetic_Data/synthetic_fda_inspection_dataset_250.json

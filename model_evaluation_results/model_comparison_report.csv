@@ -1,0 +1,5 @@
+,Action Match,Reasoning Quality,Context Alignment,Risk Coverage,Final Score,Generic Predictions (%),Has Regulatory Ref (%),Covers Root Cause (%),Total Rows
+claude-sonnet-4.5,0.41,0.43,0.34,0.5,0.42,90.67,6.67,8.0,150.0
+claude-opus-4.5,0.54,0.55,0.36,0.69,0.54,88.0,6.67,12.0,150.0
+gemini-2.5-pro,0.5,0.51,0.38,0.56,0.49,88.67,7.33,11.33,150.0
+gemini-3.1-pro,0.59,0.62,0.53,0.7,0.61,86.67,12.0,12.67,150.0
